@@ -1,3 +1,56 @@
-Welcome to the paranext-core wiki!
+The purpose of this wiki is to help you find other resources about Platform.Bible and Paratext 10 Studio.
 
-*Note that code style and other such documentation is stored in the [Paranext wiki](https://github.com/paranext/paranext/wiki) and covers all Paranext repositories.*
+Please don't add original content here. Only provide pointers to other content. If new, original content is needed, create it someone else and add a link here. Also, if you see anything here that ought to change or is missing, please edit this wiki to fix it.
+
+# Code repos
+- [Core Platform.Bible code](https://github.com/paranext/paranext-core)
+- [Extension template for building a single extension](https://github.com/paranext/paranext-extension-template)
+- [Extension template for building multiple extensions in a single repo](https://github.com/paranext/paranext-multi-extension-template)
+- [Extensions intended to part of Paratext 10 Studio](https://github.com/paranext/paratext-bible-extensions)
+- [Sample extensions](https://github.com/paranext/platform-bible-sample-extensions)
+- [TJ's AI image generator extension](https://github.com/tjcouch-sil/platform-bible-extension-verse-image-generator)
+- [Experimental code for working with Platform.Bible using python](https://github.com/paranext/platform-bible-python-lib)
+
+# Builds
+- [Official builds](https://github.com/paranext/paranext-core/releases)
+- [How to create new official builds](https://github.com/paranext/paranext-core?tab=readme-ov-file#publishing)
+- [Unofficial builds created with every check-in to main](https://github.com/paranext/paranext-core/actions/workflows/package-main.yml)
+
+# Dev Guides
+- [Code Style Guide](https://github.com/paranext/paranext/wiki/Code-Style-Guide)
+- [Code Review Guide](https://github.com/paranext/paranext/wiki/Code-Review-Guide)
+- [Testing Guide](https://github.com/paranext/paranext/wiki/Testing-Guide)
+- [User Experience Style Guide](https://github.com/paranext/paranext/wiki/Design-System)
+
+# Dev Help
+- [Platform.Bible Discord](https://discord.gg/tzw22PUEAY):star:
+- [Platform.Bible APIs](https://paranext.github.io/paranext-core/)
+- [Troubleshooting Guide](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide)
+- [Paranext Extension Template GitHub Wiki](https://github.com/paranext/paranext-extension-template/wiki)
+- [Recommended React Learning Resources](https://docs.google.com/document/d/1sT85MJosKWHH4Kbljsl_Wmzy3bRdrlHav7faGA9GQmo/edit#heading=h.67pi94imi9qb)
+
+# Dev Tools
+- [Project board with issue tracking](https://github.com/orgs/paranext/projects/1)
+- [VS Code](https://code.visualstudio.com/)
+
+# Team Members
+- [People working on Platform.Bible](https://github.com/orgs/paranext/teams)
+
+# Walkthroughs
+## Building and Running Platform.Bible the First Time
+- [The core repo's README.md covers how to get started](https://github.com/paranext/paranext-core?tab=readme-ov-file#developer-install)
+## Creating an Extension
+- [Building your first extension](https://github.com/paranext/paranext-extension-template/wiki/Your-First-Extension)
+- [Creating an extension video walkthrough Feb 2024 - starts at 50:57](https://drive.google.com/file/d/12F6XpNu9cjtF9Z6Phe-7GuWWlearcw27/view?t=50m57s)
+  - [Companion doc](https://docs.google.com/document/d/1KBvnmwTxaO5h4Rq8PV82v2GELNslyVKCbFJ1-FV3TVQ)
+- [Building Extensions for Platform.Bible overview video Sep 2023](https://drive.google.com/file/d/17CM4PlL_OikCP1lvBlAp01nDoAJnPoYw/view)
+
+# Technical Designs/Specification
+- [Platform.Bible Architecture Design Slide (May 2023)](https://docs.google.com/presentation/d/1kR9BuUBvsXSnDlv4brfezS0CHDQ6PrrdOUn-lE3rSxk/edit?usp=sharing)
+- [Content Security Policy Design](https://github.com/paranext/paranext/wiki/Content-Security-Policy-Design)
+
+# General Information
+- [Platform.Bible Tech Demo Nov 2023 Recording](https://vimeo.com/889349935)
+  - [Companion slides](https://docs.google.com/presentation/d/1iikBA_hNqiPQqPkx4d_80jjGXssL0LRheYe_1e5bgjA/edit#slide=id.p)
+- [Platform architecture overview video from Sep 2023](https://drive.google.com/file/d/12QjMNGdN3ImXVri_iQBOvgreVEPlHwtk/view)
+- [Platform.Bible overview slides Jun 2023](https://docs.google.com/presentation/d/1eOvwbjh5w6d8spBX9sbZabOErI7HljhToI_q3N_EJtI/edit?usp=sharing)
