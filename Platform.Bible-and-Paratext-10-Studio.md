@@ -1,6 +1,6 @@
 The purpose of this wiki is to help you find other resources about Platform.Bible and Paratext 10 Studio.
 
-Please don't add original content here. Only provide pointers to other content. If new, original content is needed, create it someone else and add a link here. Also, if you see anything here that ought to change or is missing, please edit this wiki to fix it.
+Please don't add original content here. Only provide pointers to other content. If new, original content is needed, create it somewhere else and add a link here. Also, if you see anything here that ought to change or is missing, please edit this wiki to fix it.
 
 Several resources listed here are stored in Google drives that are not open to the public. If you would like access to something there, please [reach out on Discord](https://discord.gg/tzw22PUEAY) to talk with us about it.
 
