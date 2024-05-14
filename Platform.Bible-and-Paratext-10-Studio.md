@@ -23,6 +23,7 @@ Several resources listed here are stored in Google drives that are not open to t
 - [Code Review Guide](https://github.com/paranext/paranext/wiki/Code-Review-Guide)
 - [Testing Guide](https://github.com/paranext/paranext/wiki/Testing-Guide)
 - [User Experience Style Guide](https://github.com/paranext/paranext/wiki/Design-System)
+- [Glossary](https://www.notion.so/paratext/6ca2c1d0e4f34713a883cc07902c0b9e?v=5a8a02f436b143e0883b28ef98faabda)
 
 # Dev Help
 - [Platform.Bible Discord](https://discord.gg/tzw22PUEAY):star:
