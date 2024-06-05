@@ -8,7 +8,7 @@ Several resources listed here are stored in Google drives that are not open to t
 - [Core Platform.Bible code](https://github.com/paranext/paranext-core)
 - [Extension template for building a single extension](https://github.com/paranext/paranext-extension-template)
 - [Extension template for building multiple extensions in a single repo](https://github.com/paranext/paranext-multi-extension-template)
-- [Extensions intended to part of Paratext 10 Studio](https://github.com/paranext/paratext-bible-extensions)
+- [Extensions intended to be part of Paratext 10 Studio](https://github.com/paranext/paratext-bible-extensions)
 - [Sample extensions](https://github.com/paranext/platform-bible-sample-extensions)
 - [TJ's AI image generator extension](https://github.com/tjcouch-sil/platform-bible-extension-verse-image-generator)
 - [Experimental code for working with Platform.Bible using python](https://github.com/paranext/platform-bible-python-lib)
