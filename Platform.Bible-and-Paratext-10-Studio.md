@@ -53,6 +53,7 @@ Several resources listed here are stored in Google drives that are not open to t
 - [Platform.Bible Architecture Design Slide (May 2023)](https://docs.google.com/presentation/d/1kR9BuUBvsXSnDlv4brfezS0CHDQ6PrrdOUn-lE3rSxk/edit?usp=sharing)
 - [Content Security Policy Design](https://github.com/paranext/paranext/wiki/Content-Security-Policy-Design)
 - [Google Drive folder with various specifications](https://drive.google.com/drive/u/0/folders/1tQkmhPa4JBxYqnMr9C2wWQAN3DCUdxXN)
+- [Official USFM/USX/USJ 3.1 documentation](https://docs.usfm.bible/usfm/latest/index.html)
 
 # General Information
 - [Platform.Bible Tech Demo Nov 2023 Recording](https://vimeo.com/889349935)
