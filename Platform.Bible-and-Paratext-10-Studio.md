@@ -41,6 +41,8 @@ Several resources listed here are stored in Google drives that are not open to t
 - [People working on Platform.Bible](https://github.com/orgs/paranext/teams)
 
 # Walkthroughs
+### User Guide: Getting Started with Platform.Bible and Paratext 10 Studio
+- [Getting Started with Platform.Bible and Paratext 10 Studio](https://github.com/paranext/paranext/wiki/Getting-Started-with-Platform.Bible-and-Paratext-10-Studio)
 ### Building and Running Platform.Bible the First Time
 - [The core repo's README.md covers how to get started](https://github.com/paranext/paranext-core?tab=readme-ov-file#developer-install)
 ### Creating an Extension
