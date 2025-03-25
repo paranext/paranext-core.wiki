@@ -1,1 +1,1 @@
-Test
+Please see [Platform.Bible and Paratext 10 Studio](Platform.Bible-and-Paratext-10-Studio)
