@@ -7,6 +7,7 @@ Several resources listed here are stored in Google drives that are not open to t
 # Download
 
 [Platform.Bible](https://platform.paratext.org/)
+
 [Paratext 10 Studio](https://studio.paratext.org/)
 
 # Code repos
