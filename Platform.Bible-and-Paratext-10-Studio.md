@@ -4,6 +4,11 @@ Please don't add original content here. Only provide pointers to other content. 
 
 Several resources listed here are stored in Google drives that are not open to the public. If you would like access to something there, please [reach out on Discord](https://discord.gg/tzw22PUEAY) to talk with us about it.
 
+# Download
+
+[Platform.Bible](https://platform.paratext.org/)
+[Paratext 10 Studio](https://studio.paratext.org/)
+
 # Code repos
 - [Core Platform.Bible code](https://github.com/paranext/paranext-core)
 - [Extension template for building a single extension](https://github.com/paranext/paranext-extension-template)
