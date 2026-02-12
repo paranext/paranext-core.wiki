@@ -53,8 +53,10 @@ Several resources listed here are stored in Google drives that are not open to t
 - [The core repo's README.md covers how to get started](https://github.com/paranext/paranext-core?tab=readme-ov-file#developer-install)
 ### Creating an Extension
 - [Building your first extension](https://github.com/paranext/paranext-extension-template/wiki/Your-First-Extension)
-- [Creating an extension video walkthrough Feb 2024 - starts at 50:57](https://drive.google.com/file/d/12F6XpNu9cjtF9Z6Phe-7GuWWlearcw27/view?t=50m57s)
-  - [Companion doc](https://docs.google.com/document/d/1KBvnmwTxaO5h4Rq8PV82v2GELNslyVKCbFJ1-FV3TVQ)
+- [Video walkthrough: Creating an extension - Feb 2024 - starts at 50:57 (slightly out-of-date)](https://drive.google.com/file/d/12F6XpNu9cjtF9Z6Phe-7GuWWlearcw27/view?t=50m57s)
+  - [Built extension repository - up-to-date](https://github.com/tjcouch-sil/platform-bible-extension-verse-image-generator)
+  - [Walkthrough doc - see comments for updates since the video](https://docs.google.com/document/d/1U2UN-VqEkLtyCYozoXYp98ZlpzvEM0rgsCtU19YxICI/edit?tab=t.0#heading=h.wo97c7v4n3gd)
+  - [Presentation companion doc - contains helpful links](https://docs.google.com/document/d/1KBvnmwTxaO5h4Rq8PV82v2GELNslyVKCbFJ1-FV3TVQ)
 - [Building Extensions for Platform.Bible overview video Sep 2023](https://drive.google.com/file/d/17CM4PlL_OikCP1lvBlAp01nDoAJnPoYw/view)
 
 # Technical Designs/Specification
